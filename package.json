@@ -1,0 +1,23 @@
+{
+  "name": "discord-bot-host",
+  "version": "1.0.0",
+  "description": "24/7 Discord bot hosting dashboard",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5",
+    "chalk": "^4.1.2",
+    "ws": "^8.18.0",
+    "passport": "^0.7.0",
+    "passport-discord": "^0.1.4",
+    "express-session": "^1.18.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
